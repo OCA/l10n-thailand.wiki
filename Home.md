@@ -32,6 +32,8 @@ Here are initial list of what should be included in Thai Localization. The list 
   - WHT certificate (annual)
 
 ### Misc
+- Thailand sample CoA for different kind of business
+  > Accounting hierarchy report example, https://github.com/OCA/l10n-spain/pull/480/files
 - Doctype Sequence, Base on Document Type, not Journal
 - Stock management
 - Stock bin card
