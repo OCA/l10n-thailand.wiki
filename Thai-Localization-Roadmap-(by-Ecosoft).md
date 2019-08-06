@@ -1,8 +1,8 @@
 ## Financial Statement
 
 * TB (1,2,3,4,5,...)
-* BS (1 = 2+3)
-* PL (4 – 5+6+...)
+* BS (1 = 2+3) - @Saran440 (use l10n_th as CoA)
+* PL (4 – 5+6+...) - @Saran440 (use l10n_th as CoA)
   * CC
   * PC
   * Project
@@ -10,15 +10,15 @@
 * NTF (open items helps to NTF and BS detail)
 * Cashflow statement (for listed company and Public company)
 * GL
-* Bank statement
-* Stock report (Stock valuation)
+* Bank statement - @Saran440
 * Partner ledger
 * Ratio report
 
 ## Stock
 
-* Stock card (Bin card)
-* Stock valuation report
+* Stock card (Bin card) - @ps-tubtim
+  * https://github.com/OCA/stock-logistics-reporting/pull/69
+* Stock valuation report - @ps-tubtim
 
 ## Tax
 
